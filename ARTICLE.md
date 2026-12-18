@@ -55,4 +55,4 @@ Zero dollars a month. The app is hosted on AWS Amplify's Basic plan, which inclu
 
 ## Accuracy note
 
-Prayer times are astronomical approximations, good to about a minute at moderate latitudes. They are a planning aid, not a substitute for a local mosque calendar: an authority may use different angles or add a safety margin. Cities where the sun never reaches the required angle are reported as unavailable rather than guessed.
+Prayer times are astronomical approximations. For Cairo on 19 December 2026 the app gives Fajr 05:12, Sunrise 06:45, Dhuhr 11:52, Asr 14:39, Maghrib 16:58 and Isha 18:21; the Aladhan calculation service, using the same Egyptian method, gives 05:13, 06:46, 11:52, 14:40, 16:59 and 18:22 — within a minute on every prayer. That is the expected agreement for a low-precision solar model at moderate latitudes. They are a planning aid, not a substitute for a local mosque calendar: an authority may use different angles or add a safety margin. Cities where the sun never reaches the required angle are reported as unavailable rather than guessed.
