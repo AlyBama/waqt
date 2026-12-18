@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/lib/astro.ts","./src/lib/cities.ts","./src/lib/i18n.ts","./src/lib/ics.ts","./src/lib/planner.ts","./src/lib/share.ts"],"version":"5.9.3"}
